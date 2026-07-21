@@ -1,0 +1,39 @@
+{% extends "layouts/custom.html" %}
+{% block head %}
+  <link rel="icon" type="image/x-icon" href="/public/img/pawel.png">
+{% endblock %}
+
+{% block pageTitle %}
+Pawel – Companies House Accessibility Lab
+{% endblock %}
+
+{% block content %}
+<main class="vertically-centred">
+    <section class="two-col has-bg">
+        <div class="col image">
+            <img class="avatar" src="/public/img/Pawel.png" alt="Pawel's profile picture" />
+        </div>
+        <div class="col content">
+            <h1 class="text-hero text-primary">
+                Pawel
+            </h1>
+            <ul class="list">
+                <li class="body-text-l">
+                    24 year old chemistry graduate
+                </li>
+                <li class="body-text-l">
+                    Autism and anxiety
+                </li>
+                <li class="body-text-l">
+                    Adjusts things, like colours, to reduce potential stress and distractions
+                </li>
+            </ul>
+        </div>
+
+
+    </section>
+
+    <a href="frustrations.html" class="btn" role="button">Pawel's frustrations</a>
+</main>
+
+{% endblock %}

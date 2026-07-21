@@ -1,0 +1,39 @@
+{% extends "layouts/custom.html" %}
+{% block head %}
+  <link rel="icon" type="image/x-icon" href="/public/img/helena.png">
+{% endblock %}
+
+{% block pageTitle %}
+Helena – Companies House Accessibility Lab
+{% endblock %}
+
+{% block content %}
+<main class="vertically-centred">
+    <section class="two-col has-bg">
+        <div class="col image">
+            <img class="avatar" src="/public/img/Helena.png" alt="Helena's profile picture" />
+        </div>
+        <div class="col content">
+            <h1 class="text-hero text-primary">
+                Helena
+            </h1>
+            <ul class="list">
+                <li class="body-text-l">
+                   34 years old
+                </li>
+                <li class="body-text-l">
+                    Has been diagnosed with dyscalculia
+                </li>
+                <li class="body-text-l">
+                   Does not use any assistive technology but needs extra time to check her answers
+                </li>
+            </ul>
+        </div>
+
+
+    </section>
+
+    <a href="frustrations.html" class="btn" role="button">Helena's frustrations</a>
+</main>
+
+{% endblock %}

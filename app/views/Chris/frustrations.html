@@ -1,0 +1,42 @@
+{% extends "layouts/custom.html" %}
+{% block head %}
+  <link rel="icon" type="image/x-icon" href="/public/img/chris.png">
+{% endblock %}
+
+{% block pageTitle %}
+Chris's frustrations - Companies House Accessibility Lab
+{% endblock %}
+
+{% block content %}
+<main class="vertically-centred">
+    <section class="two-col has-bg">
+        <div class="col image">
+            <img class="avatar" src="/public/img/Chris.png" alt="Chris's profile picture" />
+        </div>
+        <div class="col content">
+            <h1 class="heading-l text-primary">
+                Chris's frustrations
+            </h1>
+            <ul class="list">
+                <li class="body-text-l">
+                    Gets annoyed when he can’t use parts of a website with a keyboard, like video players and navigation menus
+                </li>
+                <li class="body-text-l">
+                    Takes him a while to fill out forms and hates it when they time out without much warning
+                </li>
+                <li class="body-text-l">
+                    Wastes a lot of time trying to tab through things like navigation menus
+                </li>
+                <li class="body-text-l">
+                    Sometimes has problems with pop-up boxes
+                </li>
+            </ul>
+        </div>
+
+
+    </section>
+
+    <a href="quote.html" class="btn" role="button">Continue</a>
+</main>
+
+{% endblock %}

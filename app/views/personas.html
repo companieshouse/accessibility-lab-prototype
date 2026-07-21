@@ -1,0 +1,68 @@
+{% extends "layouts/custom.html" %}
+
+{% block pageTitle %}
+  Our Personas – Companies House Accessibility Lab
+{% endblock %}
+
+{% block content %}
+<main class="">
+  
+  <h1 class="text-hero text-primary">
+    Our personas
+  </h1>
+  <p class="body-text-l">These are our accessibility personas. Each persona represents a different user with unique accessibility needs and challenges.</p>
+  <p class="body-text-l">Select a persona to understand more about the challenges they face, what they find frustrating, then try to complete a simple task.</p>
+
+
+  <h2 class="heading-l text-primary">Choose a persona</h2>
+  
+<ul class="grid">
+  <li class="card">
+    <img src="/public/img/claudia.png" alt="Claudia's profile picture" />
+    <h3 class="heading-s"><a href="/Claudia/index.html">Claudia</a></h3>
+    <p class="body-text">sight impaired screen magnifier user</p>
+  </li>
+  <li class="card">
+    <img src="/public/img/ashleigh.png" alt="Ashleigh's profile picture" />
+    <h3 class="heading-s"><a href="Ashleigh/index.html">Ashleigh</a></h3>
+    <p class="body-text">severely sight impaired screen reader user</p>
+  </li>
+  <li class="card">
+    <img src="/public/img/ron.png" alt="Ron's profile picture" />
+    <h3 class="heading-s"><a href="/ron/index.html">Ron</a></h3>
+    <p class="body-text">older user with multiple conditions</p>
+  </li>
+      <li class="card">
+    <img src="/public/img/chris.png" alt="Chris's profile picture" />
+    <h3 class="heading-s"><a href="Chris/index.html">Chris</a></h3>
+    <p class="body-text">user with rheumatoid arthritis</p>
+  </li>
+  <li class="card">
+    <img src="/public/img/pawel.png" alt="Pawel's profile picture" />
+    <h3 class="heading-s"><a href="Pawel/index.html">Pawel</a></h3>
+    <p class="body-text">autistic user</p>
+  </li>
+    <li class="card">
+    <img src="/public/img/simone.png" alt="Simone's profile picture" />
+    <h3 class="heading-s"><a href="Simone/index.html">Simone</a></h3>
+    <p class="body-text">dyslexic user</p>
+  </li>
+      <li class="card">
+    <img src="/public/img/saleem.png" alt="Saleem's profile picture" />
+    <h3 class="heading-s"><a href="Saleem/index.html">Saleem</a></h3>
+    <p class="body-text">profoundly deaf user</p>
+  </li>
+      <li class="card">
+    <img src="/public/img/helena.png" alt="Helena's profile picture" />
+    <h3 class="heading-s"><a href="Helena/index.html">Helena</a></h3>
+    <p class="body-text">user with dyscalculia</p>
+  </li>
+
+</ul>
+<h2 class="heading-m text-primary">Disclaimer about accessibility</h2>
+<p class="body-text">The purpose of each task is to demonstrate the issues people may face when using poorly written websites. These pages have been coded in a way to make it difficult, if not impossible, to correctly complete the task.</p>
+<p class="body-text">Users are expected to only need to use the tools as defined within each of the individuals personas. Users that require further assistive technology to access the web may not be able to experience or interact with the tasks as intended.</p>
+
+</main>
+
+{% endblock %}

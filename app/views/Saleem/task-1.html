@@ -1,0 +1,51 @@
+{% extends "layouts/govuk.html" %}
+
+{% block pageTitle %}
+  Task 1 - Saleem - Companies House Accessibility Lab
+{% endblock %}
+
+{% block content %}
+<script src="/public/javascripts/translate-to-piglatin.user.js" type="text/javascript" async=""></script>
+
+<div class="govuk-grid-row">
+    <div class="govuk-grid-column-two-thirds">
+      <h1 class="govuk-heading-xl">When to submit your application</h1>
+      <p>We must receive your completed application form on or before the 15th day of the second month following the month you are reporting if you do not submit your application electronically or the 25th day of the second month following the month you are reporting if you submit your application electronically.</p>
+
+      <h2 class="govuk-heading-m">Guide Dogs for the Blind</h2>
+
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/F3Z9zOqtckg?mute=1&amp;controls=0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
+
+      <p class="govuk-!-margin-top-6 govuk-heading-l">Questions</p>
+
+      <form action="task-1-results.html" method="get">
+
+        <div class="govuk-form-group">
+          <label class="govuk-label" for="guide-dogs">How many people were provided with guide dogs this year?</label>
+          <input class="govuk-input govuk-!-width-one-quarter" id="guide-dogs" name="guide-dogs" type="text" autocomplete="off">
+        </div>
+      
+        <div class="govuk-form-group">
+          <fieldset class="govuk-fieldset">
+            <div class="govuk-fieldset__legend">When do we need to receive your application if you send it electronically?</div>
+            <div class="govuk-radios govuk-radios--inline">
+              <div class="govuk-radios__item">
+                <input class="govuk-radios__input" id="application-1" name="application" type="radio" value="By the 25th day of the second month following the month you are reporting">
+                <label class="govuk-label govuk-radios__label" for="application-1">By the 25th day of the second month following the month you are reporting</label>
+              </div>
+              <div class="govuk-radios__item">
+                <input class="govuk-radios__input" id="application-2" name="application" type="radio" value="On or before the 15th day of the second month following the month you are reporting">
+                <label class="govuk-label govuk-radios__label" for="application-2">On or before the 15th day of the second month following the month you are reporting</label>
+              </div>
+            </div>
+          </fieldset>
+        </div>
+
+        <button class="govuk-button" data-module="govuk-button">Submit</button>
+
+     </form>
+
+    </div>
+  </div>
+
+{% endblock %}

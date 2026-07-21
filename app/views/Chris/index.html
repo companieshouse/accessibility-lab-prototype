@@ -1,0 +1,39 @@
+{% extends "layouts/custom.html" %}
+{% block head %}
+  <link rel="icon" type="image/x-icon" href="/public/img/chris.png">
+{% endblock %}
+
+{% block pageTitle %}
+Chris – Companies House Accessibility Lab
+{% endblock %}
+
+{% block content %}
+<main class="vertically-centred">
+    <section class="two-col has-bg">
+        <div class="col image">
+            <img class="avatar" src="/public/img/Chris.png" alt="Chris's profile picture" />
+        </div>
+        <div class="col content">
+            <h1 class="text-hero text-primary">
+                Chris
+            </h1>
+            <ul class="list">
+                <li class="body-text-l">
+                    53 year old management accountant
+                </li>
+                <li class="body-text-l">
+                    Rheumatoid arthritis
+                </li>
+                <li class="body-text-l">
+                    Uses keyboard only, no mouse and just started using voice control
+                </li>
+            </ul>
+        </div>
+
+
+    </section>
+
+    <a href="frustrations.html" class="btn" role="button">Chris's frustrations</a>
+</main>
+
+{% endblock %}

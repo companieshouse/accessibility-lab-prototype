@@ -1,0 +1,42 @@
+{% extends "layouts/custom.html" %}
+{% block head %}
+  <link rel="icon" type="image/x-icon" href="/public/img/ron.png">
+{% endblock %}
+
+{% block pageTitle %}
+Ron's frustrations - Companies House Accessibility Lab
+{% endblock %}
+
+{% block content %}
+<main class="vertically-centred">
+    <section class="two-col has-bg">
+        <div class="col image">
+            <img class="avatar" src="/public/img/Ron.png" alt="Ron's profile picture" />
+        </div>
+        <div class="col content">
+            <h1 class="heading-l text-primary">
+                Ron's frustrations
+            </h1>
+            <ul class="list">
+                <li class="body-text-l">
+                    Hard for him to hear if there’s no hearing loop or it doesn’t work well when in a formal appointment with someone
+                </li>
+                <li class="body-text-l">
+                    Finds it stressful calling a contact centre - there’s often a lot of background noise, and he struggles when the person he’s talking to doesn’t speak clearly
+                </li>
+                <li class="body-text-l">
+                    Poor eyesight makes it hard for him to read large blocks of text
+                </li>
+                <li class="body-text-l">
+                    Doesn’t know how to adjust his browser settings and often he’ll just give up
+                </li>
+            </ul>
+        </div>
+
+
+    </section>
+
+    <a href="quote.html" class="btn" role="button">Continue</a>
+</main>
+
+{% endblock %}

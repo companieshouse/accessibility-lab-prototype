@@ -1,0 +1,40 @@
+{% extends "layouts/custom.html" %}
+{% block head %}
+  <link rel="icon" type="image/x-icon" href="/public/img/ron.png">
+{% endblock %}
+
+{% block pageTitle %}
+Summary of changes - Companies House Accessibility Lab
+{% endblock %}
+
+{% block content %}
+<main class="vertically-centred">
+    <section class="two-col has-bg">
+        <div class="col image">
+            <img class="avatar" src="/public/img/Ron.png" alt="Ron's profile picture" />
+        </div>
+        <div class="col content">
+            <h1 class="heading-l text-primary">
+                Summary of changes
+            </h1>
+            <p class="body-text-l">The following changes were made to improve the experience:</p>
+            <ul class="list">
+                <li class="body-text-l">
+                    the text colour in the panel was changed to improve readablity
+                </li>
+                <li class="body-text-l">
+                    the size of the page links were increased to make them easier to click
+                </li>
+                <li class="body-text-l">
+                    the page is split up into sections with relevent headings
+                </li>
+            </ul>
+        </div>
+
+
+    </section>
+
+    <a href="/personas.html" class="btn" role="button">Back to personas</a>
+</main>
+
+{% endblock %}

@@ -1,0 +1,37 @@
+{% extends "layouts/custom.html" %}
+{% block head %}
+  <link rel="icon" type="image/x-icon" href="/public/img/claudia.png">
+{% endblock %}
+
+{% block pageTitle %}
+Your task - Companies House Accessibility Lab
+{% endblock %}
+
+{% block content %}
+<main class="vertically-centred">
+    <section class="two-col has-bg">
+        <div class="col image">
+            <img class="avatar" src="/public/img/claudia.png" alt="Claudia's profile picture" />
+        </div>
+        <div class="col content">
+            <h1 class="heading-l text-primary">
+                Your task
+            </h1>
+            <p class="body-text-l">On the next screen, you will see a simulation of how Claudia may experience a page.</p>
+            <p class="body-text-l">You need to:</p>
+            <ol class="list">
+                <li class="body-text-l">Read the text on the page</li>
+                <li class="body-text-l">Find out the <strong>total number of ministers</strong></li>
+                <li class="body-text-l"><strong>Fill in the form</strong> on the page</li>
+                <li class="body-text-l">Submit your answers</li>
+
+            </ol>
+        </div>
+
+
+    </section>
+
+    <a href="task-1.html" class="btn" role="button">Start task</a>
+</main>
+
+{% endblock %}

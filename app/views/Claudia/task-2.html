@@ -1,0 +1,65 @@
+{% extends "layouts/govuk.html" %}
+
+{% block pageTitle %}
+  Task 1 - Claudia - Companies House Accessibility Lab
+{% endblock %}
+
+{% block content %}
+<link href="/public/stylesheets/zoom.user.css" rel="stylesheet" media="all">
+<link href="/public/stylesheets/high-contrast.user.css" rel="stylesheet" media="all">
+<script src="/public/javascripts/scroll-at-edge.js" type="text/javascript" async=""></script>
+<div class="govuk-grid-row govuk-body">
+    <div class="govuk-grid-column-two-thirds">
+      <h1 class="govuk-heading-xl">Claudia's task</h1>
+      <h2 class="govuk-heading-l">Who runs the government</h2>
+      <h3>The Prime Minister</h3>
+      <p>The Prime Minister is head of the UK government. They are ultimately responsible for all policy and decisions. They:
+      </p><ul class="govuk-list govuk-list--bullet">
+            <li>oversee the operation of the Civil Service and government agencies</li>
+            <li>appoint members of the government</li>
+            <li>are the principal government figure in the House of Commons</li>
+      </ul>
+      <h3>The Cabinet</h3>
+      <p>The Cabinet is made up of the senior members of government. Every week during Parliament, members of the Cabinet (Secretaries of State from all departments and some other ministers) meet to discuss the most important issues for the government.</p>
+
+      <h3>Ministers</h3>
+      <p class="govuk-!-margin-bottom-1">1 Prime Minister</p>
+      <p class="govuk-!-margin-bottom-1">+ 20 Cabinet ministers</p>
+      <p class="govuk-!-margin-bottom-1">+ 97 Other ministers</p>
+      <p>= 118 Total ministers</p>
+
+      <p>Ministers are chosen by the Prime Minister from the members of the House of Commons and House of Lords. They are responsible for the actions, successes and failures of their departments.</p>
+
+      <h2 class="govuk-heading-l">Questions</h2>
+
+      <form action="task-2-results.html" method="get">
+
+        <div class="govuk-form-group">
+          <label class="govuk-label" for="year">Number of other ministers</label>
+          <input class="govuk-input govuk-!-width-one-quarter" id="year" name="other-ministers" type="text" autocomplete="off">
+        </div>
+      
+        <div class="govuk-form-group">
+          <fieldset class="govuk-fieldset">
+            <div class="govuk-fieldset__legend">Are you confident with your answer?</div>
+            <div class="govuk-radios govuk-radios--inline">
+              <div class="govuk-radios__item">
+                <input class="govuk-radios__input" id="confident-2-yes" name="confident-2" type="radio" value="yes">
+                <label class="govuk-label govuk-radios__label" for="confident-2-yes">Yes</label>
+              </div>
+              <div class="govuk-radios__item">
+                <input class="govuk-radios__input" id="confident-2-no" name="confident-2" type="radio" value="no">
+                <label class="govuk-label govuk-radios__label" for="confident-2-no">No</label>
+              </div>
+            </div>
+          </fieldset>
+        </div>
+      
+        <button class="govuk-button" data-module="govuk-button">Submit</button>
+
+     </form>
+
+    </div>
+  </div>
+
+{% endblock %}

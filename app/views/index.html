@@ -1,20 +1,18 @@
-{% extends "layouts/main.html" %}
+{% extends "layouts/custom.html" %}
 
-{% set pageName="Home" %}
+{% block pageTitle %}
+  Companies House Accessibility Lab
+{% endblock %}
 
 {% block content %}
-
-<div class="govuk-grid-row">
-  <div class="govuk-grid-column-two-thirds">
-
-    {% include "govuk-prototype-kit/includes/homepage-top.njk" %}
-
-    <h1 class="govuk-heading-xl">
-      {{ serviceName }}
-    </h1>
-
-    {% include "govuk-prototype-kit/includes/homepage-bottom.njk" %}
-  </div>
-</div>
+<main class="vertically-centred">
+  <h1 class="heading-l text-primary">
+    Companies House <span class="text-hero display-block">Accessibility Lab</span>
+  </h1>
+  <p class="body-text-l">
+    An experiential space to explore accessibility and inclusive design.
+  </p>
+  <a href="enter.html" class="btn" role="button">Enter the Lab</a>
+</main>
 
 {% endblock %}

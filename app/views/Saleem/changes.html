@@ -1,0 +1,37 @@
+{% extends "layouts/custom.html" %}
+{% block head %}
+  <link rel="icon" type="image/x-icon" href="/public/img/saleem.png">
+{% endblock %}
+
+{% block pageTitle %}
+Summary of changes - Companies House Accessibility Lab
+{% endblock %}
+
+{% block content %}
+<main class="vertically-centred">
+    <section class="two-col has-bg">
+        <div class="col image">
+            <img class="avatar" src="/public/img/Saleem.png" alt="Saleem's profile picture" />
+        </div>
+        <div class="col content">
+            <h1 class="heading-l text-primary">
+                Summary of changes
+            </h1>
+            <p class="body-text-l">The following changes were made to improve the experience:</p>
+            <ul class="list">
+                <li class="body-text-l">
+                    the information displayed in a tabular format
+                </li>
+                <li class="body-text-l">
+                    the video had closed captions added
+                </li>
+            </ul>
+        </div>
+
+
+    </section>
+
+    <a href="/personas.html" class="btn" role="button">Back to personas</a>
+</main>
+
+{% endblock %}

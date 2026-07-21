@@ -1,0 +1,39 @@
+{% extends "layouts/custom.html" %}
+{% block head %}
+  <link rel="icon" type="image/x-icon" href="/public/img/saleem.png">
+{% endblock %}
+
+{% block pageTitle %}
+Saleem – Companies House Accessibility Lab
+{% endblock %}
+
+{% block content %}
+<main class="vertically-centred">
+    <section class="two-col has-bg">
+        <div class="col image">
+            <img class="avatar" src="/public/img/Saleem.png" alt="Saleem's profile picture" />
+        </div>
+        <div class="col content">
+            <h1 class="text-hero text-primary">
+                Saleem
+            </h1>
+            <ul class="list">
+                <li class="body-text-l">
+                   22 years old, unemployed
+                </li>
+                <li class="body-text-l">
+                    Deaf
+                </li>
+                <li class="body-text-l">
+                   Uses BSL as his main language, English is his second language, always has video captions switched on
+                </li>
+            </ul>
+        </div>
+
+
+    </section>
+
+    <a href="frustrations.html" class="btn" role="button">Saleem's frustrations</a>
+</main>
+
+{% endblock %}

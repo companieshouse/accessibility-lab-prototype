@@ -1,0 +1,45 @@
+{% extends "layouts/custom.html" %}
+{% block head %}
+  <link rel="icon" type="image/x-icon" href="/public/img/simone.png">
+{% endblock %}
+
+{% block pageTitle %}
+Simone's frustrations - Companies House Accessibility Lab
+{% endblock %}
+
+{% block content %}
+<main class="vertically-centred">
+    <section class="two-col has-bg">
+        <div class="col image">
+            <img class="avatar" src="/public/img/Simone.png" alt="Simone's profile picture" />
+        </div>
+        <div class="col content">
+            <h1 class="heading-l text-primary">
+                Simone's frustrations
+            </h1>
+            <ul class="list">
+                <li class="body-text-l">
+                    Takes a while to fill in forms, and sometimes has to ask her husband or older son to check what she has written
+                </li>
+                <li class="body-text-l">
+                    Her spelling is bad, and so relies on things like search engines to offer her suggestions as to what she meant
+                </li>
+                <li class="body-text-l">
+                    Still asks a colleague to check important emails she’s sending, just in case
+                </li>
+                <li class="body-text-l">
+                    Can’t concentrate when things like banners or tickers move on a page
+                </li>
+                <li class="body-text-l">
+                    Struggles when there’s a lot of writing to read, or when the language is complicated. Uses audiobooks
+                </li>                
+            </ul>
+        </div>
+
+
+    </section>
+
+    <a href="quote.html" class="btn" role="button">Continue</a>
+</main>
+
+{% endblock %}

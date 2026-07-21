@@ -1,0 +1,39 @@
+{% extends "layouts/custom.html" %}
+{% block head %}
+  <link rel="icon" type="image/x-icon" href="/public/img/ashleigh.png">
+{% endblock %}
+
+{% block pageTitle %}
+Ashleigh's frustrations - Companies House Accessibility Lab
+{% endblock %}
+
+{% block content %}
+<main class="vertically-centred">
+    <section class="two-col has-bg">
+        <div class="col image">
+            <img class="avatar" src="/public/img/Ashleigh.png" alt="Ashleigh's profile picture" />
+        </div>
+        <div class="col content">
+            <h1 class="heading-l text-primary">
+                Ashleigh's frustrations
+            </h1>
+            <ul class="list">
+                <li class="body-text-l">
+                    Annoyed when she has to look for a phone number or ask for help when a website doesn’t work with her screen reader
+                </li>
+                <li class="body-text-l">
+                    Sometimes guesses what she needs to fill in because a screen reader can’t read forms if they aren’t labelled properly
+                </li>
+                <li class="body-text-l">
+                    Can’t visualise the item she’s looking at when shopping online because there’s no description that her screen reader can understand
+                </li>             
+            </ul>
+        </div>
+
+
+    </section>
+
+    <a href="quote.html" class="btn" role="button">Continue</a>
+</main>
+
+{% endblock %}

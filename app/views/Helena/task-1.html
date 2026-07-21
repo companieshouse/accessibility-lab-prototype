@@ -1,0 +1,106 @@
+{% extends "layouts/govuk.html" %}
+
+{% block pageTitle %}
+  Task 1 - Helena - Companies House Accessibility Lab
+{% endblock %}
+
+{% block content %}
+<script src="/public/javascripts/no-copy-paste.user.js" type="text/javascript" async=""></script>
+<script src="/public/javascripts/change-numbers.user.js" type="text/javascript" async=""></script>
+
+<div class="govuk-grid-row">
+    <div class="govuk-grid-column-two-thirds">
+      <h1 class="govuk-heading-xl">Driving Mileage – hired car</h1>
+               
+        <p>You have <strong id="time">80</strong> seconds to complete your submission.</p>
+
+        <script>
+          function startTimer(duration, display) {
+            var timer = duration;
+              countdown = setInterval(function () {
+                  seconds = parseInt(timer, 10);
+          
+                  display.textContent = seconds;
+          
+                  if (--timer < 0) {
+                      timer = duration;
+                      clearInterval(countdown);
+                  }
+              }, 1000);
+          }
+          
+          var display = document.querySelector('#time');
+
+          startTimer(89, display);  
+        </script>
+
+        <div class="govuk-inset-text">
+          Your reference number is <strong>OI234567</strong>.
+        </div>
+
+        <p>There are fees depending on the distance in which you have driven using our hire cars. As our hire cars are charged on mileage covered, please check the fees payable on your behalf. The fees before 20.02.2022 are in the table below. The fees after 20.02.2022 are in the following table. There is also an extra 10% administration fee on top of your total fee so please make sure to add this to your total.</p>
+      
+        <table class="govuk-table">
+          <tbody class="govuk-table__body">
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell">Between 10-1000 MILE<span class="swap-char">S</span></td>
+              <td class="govuk-table__cell" style="min-width: 100px;">£10<span class="extra-zero extra-zero--hide">0</span>.00</td>
+            </tr>
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><span class="swap-char">B</span>etween 1000-10000<span class="extra-zero extra-zero--hide">0</span> MILES</td>
+              <td class="govuk-table__cell" style="min-width: 100px;">£100<span class="extra-zero extra-zero--hide">0</span>.00</td>
+            </tr>
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><span class="swap-char">B</span>etween 10000<span class="extra-zero extra-zero--hide">0</span>-100000<span class="extra-zero extra-zero--hide">0</span> MILE<span class="swap-char">S</span></td>
+              <td class="govuk-table__cell" style="min-width: 100px;">£150.00</td>
+            </tr>
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell">More than 100000<span class="extra-zero extra-zero--hide">0</span> MILE<span class="swap-char">S</span></td>
+              <td class="govuk-table__cell" style="min-width: 100px;">£300.00</td>
+            </tr>   
+          </tbody>
+        </table>
+
+        <table class="govuk-table">
+          <tbody class="govuk-table__body">
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><span class="swap-char">B</span>etween 10-1000 MILES</td>
+              <td class="govuk-table__cell" style="min-width: 100px;">£50<span class="extra-zero extra-zero--hide">0</span>.00</td>
+            </tr>
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell">Between 1000-10000<span class="extra-zero extra-zero--hide">0</span> MILE<span class="swap-char">S</span></td>
+              <td class="govuk-table__cell" style="min-width: 100px;">£150<span class="extra-zero extra-zero--hide">0</span>.00</td>
+            </tr>
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><span class="swap-char">B</span>etween 10000<span class="extra-zero extra-zero--hide">0</span>-100000<span class="extra-zero extra-zero--hide">0</span> MILES</td>
+              <td class="govuk-table__cell" style="min-width: 100px;">£250.00</td>
+            </tr>
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell">More than 100000<span class="extra-zero extra-zero--hide">0</span> MILE<span class="swap-char">S</span></td>
+              <td class="govuk-table__cell" style="min-width: 100px;">£400<span class="extra-zero extra-zero--hide">0</span>.00</td>
+            </tr>   
+          </tbody>
+        </table>
+        
+      <h2 class="govuk-heading-m">Questions</h2>
+
+      <form action="task-1-results.html" method="get">
+
+        <div class="govuk-form-group">
+          <label class="govuk-label" for="charge">How much will you be charged altogether for driving 57000 miles in a car hired after 20.02.2022?</label>
+          <input class="govuk-input govuk-!-width-one-quarter" id="charge" name="charge" type="text" autocomplete="off" value="">
+        </div>
+      
+        <div class="govuk-form-group">
+          <label class="govuk-label" for="reference">What is your reference number?</label>
+          <input class="govuk-input govuk-!-width-one-quarter" id="reference" name="reference" type="text" autocomplete="off" value="">
+        </div>
+
+        <button class="govuk-button" data-module="govuk-button">Submit</button>
+
+     </form>
+
+    </div>
+  </div>
+
+{% endblock %}

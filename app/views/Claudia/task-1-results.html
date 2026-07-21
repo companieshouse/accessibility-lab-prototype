@@ -1,0 +1,71 @@
+{% extends "layouts/custom.html" %}
+{% block head %}
+  <link rel="icon" type="image/x-icon" href="/public/img/claudia.png">
+{% endblock %}
+
+{% block pageTitle %}
+Your results - Companies House Accessibility Lab
+{% endblock %}
+
+{% block content %}
+<main class="">
+    <section class="two-col has-bg">
+        <div class="col image">
+            <img class="avatar" src="/public/img/claudia.png" alt="Claudia's profile picture" />
+        </div>
+        <div class="col content">
+            <h1 class="heading-l text-primary">
+                Your results
+            </h1>
+
+            <dl class="summary-table">
+                <dt class="body-text-l">Total number of ministers</dt>
+                <dd class="body-text-l">
+                    {% if not data['total-ministers'] %}
+                        <strong>Didn't answer</strong>
+                    {% else %}
+                        <strong>{{ data['total-ministers'] }}</strong>
+                    {% endif %}
+                </dd>
+                <dd class="body-text-l">
+                    {% if not data['total-ministers'] %}
+                        ❌ Wrong 
+                    {% elseif data['total-ministers'] == '118' %}
+                        ✅ Correct
+                    {% else %}
+                        ❌ Wrong
+                    {% endif %}
+                </dd>
+                <dt class="body-text-l">Complete the form</dt>
+                <dd class="body-text-l">
+                    {% if data['total-ministers'] and data['confident'] %}
+                    <strong>Yes</strong>
+                    {% else %}
+                        <strong>No</strong>
+                    {% endif %}
+                </dd>
+                <dd class="body-text-l">
+                    {% if data['total-ministers'] and data['confident'] %}
+                        ✅ Complete 
+                    {% else %}
+                        ❌ Incomplete
+                    {% endif %}
+                </dd>
+            </dl>
+            <h2 class="heading-m text-primary">Reflections</h2>
+            <ul class="list">
+            <li class="body-text-l">How did you find task?</li>
+            <li class="body-text-l">Did you have any difficulties in completing it?</li>
+            <li class="body-text-l">Did you answer both questions?</li>
+            <li class="body-text-l">How could the task be improved for accessibility?</li>
+            </ul>
+        </div>
+
+
+    </section>
+    <div class="center">
+    <a href="task-2-overview.html" class="btn" role="button">Next task</a>
+    </div>
+</main>
+
+{% endblock %}

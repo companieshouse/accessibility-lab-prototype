@@ -1,0 +1,42 @@
+{% extends "layouts/custom.html" %}
+{% block head %}
+  <link rel="icon" type="image/x-icon" href="/public/img/helena.png">
+{% endblock %}
+
+{% block pageTitle %}
+Helena's frustrations - Companies House Accessibility Lab
+{% endblock %}
+
+{% block content %}
+<main class="vertically-centred">
+    <section class="two-col has-bg">
+        <div class="col image">
+            <img class="avatar" src="/public/img/Helena.png" alt="Helena's profile picture" />
+        </div>
+        <div class="col content">
+            <h1 class="heading-l text-primary">
+                Helena's frustrations
+            </h1>
+            <ul class="list">
+                <li class="body-text-l">
+                    frustrating when companies expect her to remember large numbers or codes
+                </li>
+                <li class="body-text-l">
+                    Needs help when looking at the time and planning schedules
+                </li>
+                <li class="body-text-l">
+                    Often struggles to decipher between numbers with more than one 0 in it
+                </li>
+                <li class="body-text-l">
+                    She gets overwhelmed by too many numbers on a page
+                </li>               
+            </ul>
+        </div>
+
+
+    </section>
+
+    <a href="quote.html" class="btn" role="button">Continue</a>
+</main>
+
+{% endblock %}

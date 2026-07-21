@@ -1,0 +1,34 @@
+{% extends "layouts/custom.html" %}
+{% block head %}
+  <link rel="icon" type="image/x-icon" href="/public/img/simone.png">
+{% endblock %}
+
+{% block pageTitle %}
+Your task - Companies House Accessibility Lab
+{% endblock %}
+
+{% block content %}
+<main class="vertically-centred">
+    <section class="two-col has-bg">
+        <div class="col image">
+            <img class="avatar" src="/public/img/Simone.png" alt="Simone's profile picture" />
+        </div>
+        <div class="col content">
+            <h1 class="heading-l text-primary">
+                Your next task
+            </h1>
+            <p class="body-text-l">On the next screen, you will see a similar simulation, but <strong>we've made some changes to the page</strong>.</p>
+            <p class="body-text-l">Again, you'll need to:</p>
+            <ol class="list">
+                <li class="body-text-l">Find out when your <strong>passport application processing time</strong> starts</li>
+                <li class="body-text-l">There are a couple of social media links under the text - try to <strong>select the YouTube</strong> link</li>
+            </ol>
+        </div>
+
+
+    </section>
+
+    <a href="task-2.html" class="btn" role="button">Start task</a>
+</main>
+
+{% endblock %}

@@ -1,0 +1,42 @@
+{% extends "layouts/custom.html" %}
+{% block head %}
+  <link rel="icon" type="image/x-icon" href="/public/img/claudia.png">
+{% endblock %}
+
+{% block pageTitle %}
+Claudia's frustrations - Companies House Accessibility Lab
+{% endblock %}
+
+{% block content %}
+<main class="vertically-centred">
+    <section class="two-col has-bg">
+        <div class="col image">
+            <img class="avatar" src="/public/img/claudia.png" alt="Claudia's profile picture" />
+        </div>
+        <div class="col content">
+            <h1 class="heading-l text-primary">
+                Claudia's frustrations
+            </h1>
+            <ul class="list">
+                <li class="body-text-l">
+                    Tends to forget to scroll horizontally when the screen is magnified
+                </li>
+                <li class="body-text-l">
+                    Sometimes misses fields or help text when filling in forms that are next to each other
+                </li>
+                <li class="body-text-l">
+                    Hates it when the screen is magnified and a pop-up box appears off screen
+                </li>
+                <li class="body-text-l">
+                    Get’s confused if the layout of a form isn’t consistent
+                </li>
+            </ul>
+        </div>
+
+
+    </section>
+
+    <a href="quote.html" class="btn" role="button">Continue</a>
+</main>
+
+{% endblock %}

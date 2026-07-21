@@ -1,0 +1,42 @@
+{% extends "layouts/custom.html" %}
+{% block head %}
+  <link rel="icon" type="image/x-icon" href="/public/img/pawel.png">
+{% endblock %}
+
+{% block pageTitle %}
+Pawel's frustrations - Companies House Accessibility Lab
+{% endblock %}
+
+{% block content %}
+<main class="vertically-centred">
+    <section class="two-col has-bg">
+        <div class="col image">
+            <img class="avatar" src="/public/img/Pawel.png" alt="Pawel's profile picture" />
+        </div>
+        <div class="col content">
+            <h1 class="heading-l text-primary">
+                Pawel's frustrations
+            </h1>
+            <ul class="list">
+                <li class="body-text-l">
+                    Gets easily distracted and wants to read and click everything. Wishes there wasn’t as much text or links
+                </li>
+                <li class="body-text-l">
+                    Finds moving content like banners or video distracting, and gets stressed out by bright colours
+                </li>
+                <li class="body-text-l">
+                    Thinks websites often assume you know more than you do
+                </li>
+                <li class="body-text-l">
+                    Doesn’t like using the phone, but a lot of companies don’t let you contact them by email or live chat
+                </li>
+            </ul>
+        </div>
+
+
+    </section>
+
+    <a href="quote.html" class="btn" role="button">Continue</a>
+</main>
+
+{% endblock %}

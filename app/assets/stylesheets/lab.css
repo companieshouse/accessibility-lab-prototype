@@ -1,0 +1,160 @@
+.govuk-panel.bad {
+  color: #b1b4b6;
+}
+
+.govuk-panel .govuk-panel__body {
+  font-size: 24px;
+  font-size: 1.5rem;
+}
+
+.pagination {
+  padding-top: 1em;
+}
+
+.pagination.good a {
+  padding: 0.7em 1em;
+  border: 2px solid;
+  margin-right: 0.5em;
+  font-size: 20px;
+  font-size: 1.2rem;
+}
+
+.fullscreen-scrollable-table {
+  overflow-x: auto;
+}
+
+.fullscreen-scrollable-table::-webkit-scrollbar {
+  width: 5px;
+  height: 8px;
+  background-color: #ccc;
+}
+
+.fullscreen-scrollable-table::-webkit-scrollbar-thumb {
+  background: #666;
+}
+
+.register-data-table {
+  background-color: #f3f2f1;
+  table-layout: auto !important;
+  margin-bottom: 0 !important;
+  text-align: left;
+  border-collapse: collapse;
+}
+
+.register-data-table .official-name {
+  min-width: 380px;
+}
+
+.register-data-table th,
+.register-data-table td {
+  padding: 0.5em 1em;
+}
+
+.register-data-table tr {
+  border-bottom: 2px solid #b1b4b6;
+}
+
+.register-data-table.bad th,
+.register-data-table.bad td {
+  padding-right: 2em;
+}
+
+.register-data-table th {
+  position: relative;
+  white-space: nowrap;
+}
+
+.tooltip-trigger {
+  color: #1d70b8;
+  text-decoration: underline;
+  padding: 0 0.2em;
+}
+
+.tooltip-trigger:hover {
+  color: #003078;
+}
+
+.tooltip-trigger:active {
+  color: #0b0c0c;
+}
+
+.tooltip-trigger:focus {
+  outline: 3px solid transparent;
+  color: #0b0c0c;
+  background-color: #ffdd00;
+  box-shadow: 0 0 0 3px #ffdd00;
+  box-shadow: 0 10px 0 1px #ffdd00, 0 -1px 0 1px #ffdd00;
+  text-decoration: none;
+}
+
+.tooltip {
+  background-color: #ffffff;
+  border: 3px solid #0b0c0c;
+  width: 10em;
+  padding: 0.5em;
+  position: absolute;
+  top: calc(100% - 5px);
+  left: 0;
+  white-space: normal;
+  font-weight: normal;
+  display: none;
+}
+
+.tooltip-trigger.bad:hover + .tooltip {
+  display: block;
+}
+
+.tooltip-trigger.good:focus + .tooltip {
+  display: block;
+  box-shadow: 0 0 0 3px #ffdd00;
+  z-index: 1;
+}
+
+.govuk-button.red {
+  background-color: #d4351c;
+}
+
+.govuk-button.blue {
+  background-color: #1d70b8;
+}
+
+.social-media > span {
+  font-size: 200%;
+}
+
+.social-media {
+  display: inline-block;
+  text-decoration: none;
+}
+
+
+/* HTML & CSS Graph */
+
+.chart {
+    display: grid;
+    grid-template-columns: max-content max-content 1fr;
+    gap: 1rem 2rem;
+    align-items: center;
+}
+
+.chart dt,
+.chart dd {
+    margin: 0;
+}
+
+.chart dt {
+    font-weight: 600;
+}
+
+.chart-bar {
+    height: 2rem;
+}
+
+.chart-bar span {
+    display: block;
+    height: 100%;
+    width: calc(var(--value) * 1%);
+    background:#666666;
+    border-radius: inherit;
+}
+

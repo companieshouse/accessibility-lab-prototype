@@ -1,0 +1,37 @@
+{% extends "layouts/custom.html" %}
+{% block head %}
+  <link rel="icon" type="image/x-icon" href="/public/img/chris.png">
+{% endblock %}
+
+{% block pageTitle %}
+Your task - Companies House Accessibility Lab
+{% endblock %}
+
+{% block content %}
+<main class="vertically-centred">
+    <section class="two-col has-bg">
+        <div class="col image">
+            <img class="avatar" src="/public/img/Chris.png" alt="Chris's profile picture" />
+        </div>
+        <div class="col content">
+            <h1 class="heading-l text-primary">
+                Your task
+            </h1>
+            <p class="body-text-l">On the next screen, you will see a simulation of how Chris may experience a page.</p>
+            <p class="body-text-l">Using your <strong>keyboard only</strong>, you need to:</p>
+            <ol class="list">
+                <li class="body-text-l">Read the text on the page</li>
+                <li class="body-text-l">Use the <strong>question mark</strong> to find out what the explanation is</li>
+                <li class="body-text-l"><strong>Fill in the form</strong> on the page
+                <li class="body-text-l">Submit your answers</li>
+            </ol>
+            <div class="important">
+                <h2 class="heading-s">Need help?</h2>
+                <p class="body-text-l"> You can use this <a href="/help/keyboard-only" target="_blank">Keyboard only help guide (opens in a new tab)</a>, for instructions on how to access web pages with only the keyboard.</p>
+            </div>
+    </section>
+
+    <a href="task-1.html" class="btn" role="button">Start task</a>
+</main>
+
+{% endblock %}

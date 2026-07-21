@@ -1,0 +1,39 @@
+{% extends "layouts/custom.html" %}
+{% block head %}
+  <link rel="icon" type="image/x-icon" href="/public/img/ron.png">
+{% endblock %}
+
+{% block pageTitle %}
+Ron – Companies House Accessibility Lab
+{% endblock %}
+
+{% block content %}
+<main class="vertically-centred">
+    <section class="two-col has-bg">
+        <div class="col image">
+            <img class="avatar" src="/public/img/Ron.png" alt="Ron's profile picture" />
+        </div>
+        <div class="col content">
+            <h1 class="text-hero text-primary">
+                Ron
+            </h1>
+            <ul class="list">
+                <li class="body-text-l">
+                    82 years old, retired
+                </li>
+                <li class="body-text-l">
+                    Multiple conditions: arthritis, hearing loss, cataracts, hip replacements
+                </li>
+                <li class="body-text-l">
+                    Does not use any assistive technology
+                </li>
+            </ul>
+        </div>
+
+
+    </section>
+
+    <a href="frustrations.html" class="btn" role="button">Ron's frustrations</a>
+</main>
+
+{% endblock %}

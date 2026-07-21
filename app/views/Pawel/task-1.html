@@ -1,0 +1,67 @@
+{% extends "layouts/govuk.html" %}
+
+{% block pageTitle %}
+  Task 1 - Pawel - Companies House Accessibility Lab
+{% endblock %}
+
+{% block content %}
+<link href="/public/stylesheets/distractions.user.css" rel="stylesheet" media="all">
+<link href="/public/stylesheets/dark-mode.user.css" rel="stylesheet" media="all">
+<link href="/public/stylesheets/lab.css" rel="stylesheet" media="all">
+<script src="/public/javascripts/distractions.user.js" type="text/javascript" async=""></script>
+
+<div class="govuk-grid-row">
+    <div class="govuk-grid-column-two-thirds">
+      <h1 class="govuk-heading-xl">Flu Vaccine</h1>
+
+      <script>
+
+        function startTimer(duration, display) {
+            var timer = duration, minutes, seconds;
+            setInterval(function () {
+                minutes = parseInt(timer / 60, 10);
+                seconds = parseInt(timer % 60, 10);
+        
+                minutes = minutes < 10 ? "0" + minutes : minutes;
+                seconds = seconds < 10 ? "0" + seconds : seconds;
+        
+                display.textContent = minutes + ":" + seconds;
+        
+                if (--timer < 0) {
+                    timer = duration;
+                }
+            }, 1000);
+        }
+        
+        window.onload = function () {
+            var duration = 60 * 2,
+                display = document.querySelector('#time');
+            startTimer(duration, display);
+        };
+        
+      </script>
+        
+      <p><span class="wds-paragraph-animation">You have to finish this task in</span> <strong id="time">01:12</strong> minutes!</p>
+      
+      <p class="wds-paragraph-animation">The flu vaccine is recommended for people at higher risk of getting seriously ill from flu. It's offered on the NHS every year in autumn or early winter. You can get the free NHS flu vaccine if you’re above a certain age, have certain long term health conditions, are pregnant or live in a care home. Frontline health and social care workers can also get a flu vaccine through their employer. Most eligible adults will be able to get the flu vaccine from October. This may be later than you've had the vaccine before, but it means you'll have the best protection when flu is most widespread.Some people may have their vaccination from September, including if you're pregnant (especially if you're near to your due date) – it's important to get vaccinated before giving birth to help protect yourself and your baby for the first few months of their life and if you're due to have treatment that will weaken your immune system. If you're eligible for an NHS flu vaccine, you can get your vaccine from your GP surgery or a pharmacy that offers NHS flu vaccination (if you're aged 18 or over). Some people may be able to get the vaccine through their maternity service or care home. The NHS will usually let you know in autumn or early winter when you can get your flu vaccine. Speak to your GP surgery if you have not been contacted, but you think you are eligible.</p>
+      <h2 class="govuk-heading-m wds-heading-animation">Questions</h2>
+
+      <form action="task-1-results.html" method="get">
+
+        <div class="govuk-form-group">
+          <label class="govuk-label" for="nhsflu">Where can you get the NHS flu vaccine from?</label>
+          <input class="govuk-input govuk-!-width-one-half" id="nhsflu" name="nhsflu" type="text" autocomplete="off">
+        </div>
+      
+        <h3 class="govuk-heading-m wds-heading-animation">Click the blue button</h3>
+
+        <button name="button-colour" value="Green" class="govuk-button" data-module="govuk-button">Save</button>
+        <button name="button-colour" value="Blue" class="govuk-button blue" data-module="govuk-button">Send</button>
+        <button name="button-colour" value="Red" class="govuk-button red" data-module="govuk-button">Submit</button>
+
+     </form>
+
+    </div>
+  </div>
+
+{% endblock %}

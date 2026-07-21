@@ -1,0 +1,55 @@
+{% extends "layouts/custom.html" %}
+{% block head %}
+  <link rel="icon" type="image/x-icon" href="/public/img/helena.png">
+{% endblock %}
+
+{% block pageTitle %}
+Summary of changes - Companies House Accessibility Lab
+{% endblock %}
+
+{% block content %}
+<main class="vertically-centred">
+    <section class="two-col has-bg">
+        <div class="col image">
+            <img class="avatar" src="/public/img/Helena.png" alt="Helena's profile picture" />
+        </div>
+        <div class="col content">
+            <h1 class="heading-l text-primary">
+                Summary of changes
+            </h1>
+            <p class="body-text-l">The following changes were made to improve the experience:</p>
+            <ul class="list">
+                <li class="body-text-l">
+                    the countdown timer was removed
+                </li>
+                <li class="body-text-l">
+                    content has been split into separate paragraphs
+                </li>
+                               <li class="body-text-l">
+                    the admin fee is included in the mileage charge
+                </li>
+                               <li class="body-text-l">
+                    descriptive captions added to each table
+                </li>
+                               <li class="body-text-l">
+                    headings have been applied to each table column
+                </li>
+                               <li class="body-text-l">
+                    large numerical values have been separated using commas
+                </li>
+                               <li class="body-text-l">
+                    hint text added describing the format of the reference number
+                </li>
+                                               <li class="body-text-l">
+                    copying of text not prevented, allowing users to copy the reference number
+                </li>
+            </ul>
+        </div>
+
+
+    </section>
+
+    <a href="/personas.html" class="btn" role="button">Back to personas</a>
+</main>
+
+{% endblock %}

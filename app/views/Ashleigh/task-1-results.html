@@ -1,0 +1,67 @@
+
+{% extends "layouts/custom.html" %}
+{% block head %}
+  <link rel="icon" type="image/x-icon" href="/public/img/ashleigh.png">
+{% endblock %}
+
+{% block content %}
+<main class="">
+    <section class="two-col has-bg">
+        <div class="col image">
+            <img class="avatar" src="/public/img/Ashleigh.png" alt="Ashleigh's profile picture" />
+        </div>
+        <div class="col content">
+            <h1 class="heading-l text-primary">
+                Your results
+            </h1>
+
+            <dl class="summary-table">
+                <dt class="body-text-l">Percentage of screen reader users:</dt>
+                <dd class="body-text-l">
+                    {% if not data['percentage'] %}
+                        <strong>Didn't answer</strong>
+                    {% else %}
+                        <strong>{{ data['percentage'] }}</strong>
+                    {% endif %}
+                </dd>
+                <dd class="body-text-l">
+                    {% if not data['percentage'] %}
+                        ❌ Incomplete
+                    {% elseif data['percentage'] == '29' or data['percentage'] == '29%' %}
+                        ✅ Correct
+                    {% else %}
+                        ❌ Wrong
+                    {% endif %}
+                </dd>
+                <dt class="body-text-l">Were you suprised by this figure?</dt>
+                <dd class="body-text-l">
+                    {% if data['suprised'] %}                    
+                        <strong>{{ data['suprised'] }}</strong>
+                    {% else %}
+                        <strong>Didn't answer</strong>
+                    {% endif %}
+                </dd>
+                <dd class="body-text-l">
+                    {% if data['suprised'] %}
+                        ✅ Complete 
+                    {% else %}
+                        ❌ Incomplete
+                    {% endif %}
+                </dd>
+            </dl>            
+            <h2 class="heading-m text-primary">Reflections</h2>
+            <ul class="list">
+            <li class="body-text-l">How did you find this task?</li>
+            <li class="body-text-l">Did you have any difficulties in completing it?</li>
+            <li class="body-text-l">Could you answer both questions?</li>
+            </ul>
+        </div>
+
+
+    </section>
+    <div class="center">
+    <a href="task-2-overview.html" class="btn" role="button">Next task</a>
+    </div>
+</main>
+
+{% endblock %}

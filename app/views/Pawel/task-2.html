@@ -1,0 +1,80 @@
+{% extends "layouts/govuk.html" %}
+
+{% block pageTitle %}
+  Task 2 - Pawel - Companies House Accessibility Lab
+{% endblock %}
+
+{% block content %}
+<link href="/public/stylesheets/distractions.user.css" rel="stylesheet" media="all">
+<link href="/public/stylesheets/dark-mode.user.css" rel="stylesheet" media="all">
+<link href="/public/stylesheets/lab.css" rel="stylesheet" media="all">
+<script src="/public/javascripts/distractions.user.js" type="text/javascript" async=""></script>
+
+<div class="govuk-grid-row">
+    <div class="govuk-grid-column-two-thirds">
+      <h1 class="govuk-heading-xl">Flu Vaccine</h1>
+
+      <h2 class="govuk-heading-m wds-heading-animation">Who should have the flu vaccine</h2>
+      
+      <p class="wds-paragraph-animation">The flu vaccine is recommended for people at higher risk of getting seriously ill from flu.</p>
+
+      <p class="wds-paragraph-animation">It's offered on the NHS every year in autumn or early winter.</p>
+
+      <p class="wds-paragraph-animation">You can get the free NHS flu vaccine if you</p>
+
+      <ul class="govuk-list govuk-list--bullet govuk-!-margin-bottom-6 wds-paragraph-animation">
+        <li>are aged 65 or over</li>
+        <li>have certain long-term health conditions</li>
+        <li>are pregnant</li>
+        <li>live in a care home</li>
+      </ul>
+
+      <p class="wds-paragraph-animation">Frontline health and social care workers can also get a flu vaccine through their employer.</p>
+
+      <h2 class="govuk-heading-m wds-heading-animation">When you should have the flu vaccine</h2>
+
+      <p class="wds-paragraph-animation">Most eligible adults will be able to get the flu vaccine from October.</p>
+
+      <p class="wds-paragraph-animation">This may be later than you've had the vaccine before, but it means you'll have the best protection when flu is most widespread.</p>
+
+      <p class="wds-paragraph-animation">Some people may have their vaccination from September, including if</p>
+
+      <ul class="govuk-list govuk-list--bullet govuk-!-margin-bottom-6 wds-paragraph-animation">
+        <li>you're pregnant (especially if you're near to your due date) – it's important to get vaccinated before giving birth to help protect yourself and your baby for the first few months of their life</li>
+        <li>you're due to have treatment that will weaken your immune system</li>
+      </ul>
+
+      <h2 class="govuk-heading-m wds-heading-animation">How to get the flu vaccine</h2>
+
+      <p class="wds-paragraph-animation">If you're eligible for an NHS flu vaccine, you can get your vaccine from</p>
+
+      <ul class="govuk-list govuk-list--bullet govuk-!-margin-bottom-6 wds-paragraph-animation">
+        <li>your GP surgery</li>
+        <li>a pharmacy that offers NHS flu vaccination (if you're aged 18 or over)</li>
+      </ul>
+
+      <p class="wds-paragraph-animation">Some people may be able to get the vaccine through their maternity service or care home.</p>
+
+      <p class="wds-paragraph-animation">The NHS will usually let you know in autumn or early winter when you can get your flu vaccine. Speak to your GP surgery if you have not been contacted, but you think you are eligible.</p>
+
+      <h2 class="govuk-heading-m wds-heading-animation">Questions</h2>
+
+      <form action="task-2-results.html" method="get">
+
+        <div class="govuk-form-group">
+          <label class="govuk-label" for="tamiflu">Where can you get the NHS flu vaccine from?</label>
+          <input class="govuk-input govuk-!-width-one-half" id="tamiflu" name="tamiflu" type="text" autocomplete="off">
+        </div>
+      
+        <h3 class="govuk-heading-m">Click the Submit button</h3>
+
+        <button name="button-colour" value="Save" class="govuk-button" data-module="govuk-button">Save</button>
+        <button name="button-colour" value="Submit" class="govuk-button blue" data-module="govuk-button">Submit</button>
+        <button name="button-colour" value="Send" class="govuk-button red" data-module="govuk-button">Send</button>
+
+     </form>
+
+    </div>
+  </div>
+
+{% endblock %}

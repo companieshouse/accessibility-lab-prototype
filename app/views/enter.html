@@ -1,0 +1,36 @@
+{% extends "layouts/custom.html" %}
+
+{% block head %}
+  <link rel="icon" type="image/x-icon" href="/public/img/warning.png">
+{% endblock %}
+
+{% block pageTitle %}
+  Before you come in – Companies House Accessibility Lab
+{% endblock %}
+
+{% block content %}
+<main class="">
+  <section class="warning two-col row-reverse">
+      <div class="col image">
+      <img src="/public/img/warning.png" alt="" class="w100 mt-lg max-w200">
+    </div>
+    <div class="content">
+  <h1 class="heading-l text-primary">
+    Before you come in...
+  </h1>
+  <p class="body-text-l">
+    This lab contains a series of personas designed to help you experience the web from different perspectives, and gain a better understanding of accessibility issues people may face.</p>
+  <p class="body-text-l"><strong>A simulation is never a true representation of an impairment.</strong> It’s just a tool that helps to make some things roughly as difficult for someone without that impairment.</p>
+  <h2 class="heading-m text-primary">Assistive technology</h2>
+  <p class="body-text-l">Some personas require using assistive technology, for the purpose of these examples it's ok to use the tools that are built-in to the operating system. For testing real services you should use the technology supported in the <a href="https://www.gov.uk/service-manual/technology/testing-with-assistive-technologies">service manual</a>.</p>
+  </div>
+
+    </section>
+    <a href="personas.html" class="btn" role="button">Meet the personas</a>
+    <h2 class="heading-s">Credits</h2>
+    <p class="body-text">This exercise is built on the <a href="https://personas-prototype.herokuapp.com/">great work done by the HMRC's Digital Accessibility Team</a>, and the <a href="https://alphagov.github.io/accessibility-personas/">GDS accessibility personas</a>.</p>
+  
+
+</main>
+
+{% endblock %}

@@ -1,0 +1,42 @@
+{% extends "layouts/custom.html" %}
+{% block head %}
+  <link rel="icon" type="image/x-icon" href="/public/img/saleem.png">
+{% endblock %}
+
+{% block pageTitle %}
+Saleem's frustrations - Companies House Accessibility Lab
+{% endblock %}
+
+{% block content %}
+<main class="vertically-centred">
+    <section class="two-col has-bg">
+        <div class="col image">
+            <img class="avatar" src="/public/img/Saleem.png" alt="Saleem's profile picture" />
+        </div>
+        <div class="col content">
+            <h1 class="heading-l text-primary">
+                Saleem's frustrations
+            </h1>
+            <ul class="list">
+                <li class="body-text-l">
+                    Annoyed when captions say things like ‘music playing’ and then don’t have the song words.
+                </li>
+                <li class="body-text-l">
+                    Finds it difficult to read large blocks of text - if there are no captions, transcripts are OK.
+                </li>
+                <li class="body-text-l">
+                    English isn’t great so if something isn’t easily understood needs it in BSL or a search engine to correct spelling.
+                </li>
+                <li class="body-text-l">
+                    Usually has to enter his mobile number when filling in a form, but there’s nowhere to say he prefers to get text messages to calls.
+                </li>               
+            </ul>
+        </div>
+
+
+    </section>
+
+    <a href="quote.html" class="btn" role="button">Continue</a>
+</main>
+
+{% endblock %}

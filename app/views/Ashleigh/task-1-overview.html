@@ -1,0 +1,38 @@
+{% extends "layouts/custom.html" %}
+{% block head %}
+  <link rel="icon" type="image/x-icon" href="/public/img/ashleigh.png">
+{% endblock %}
+
+{% block pageTitle %}
+Your task - Companies House Accessibility Lab
+{% endblock %}
+
+{% block content %}
+<main class="vertically-centred">
+    <section class="two-col has-bg">
+        <div class="col image">
+            <img class="avatar" src="/public/img/Ashleigh.png" alt="Ashleigh's profile picture" />
+        </div>
+        <div class="col content">
+            <h1 class="heading-l text-primary">
+                Your task
+            </h1>
+            <p class="body-text-l">On the next screen, you will see a simulation of how Ashleigh may experience a page.</p>
+            <div class="important">
+                <h2 class="heading-s">Using a screen reader</h2>
+                <p class="body-text-l">You need to use your computer's built-in screen reader for this task.</p>
+                <p class="body-text-l"> You can use this <a href="/help/screen-readers" target="_blank">Screen reader help guide (opens in a new tab)</a>, for instructions on how to use VoiceOver (Mac) or Narrator (Windows).</p>
+            </div>
+            <p class="body-text-l">You need to:</p>
+            <ol class="list">
+                <li class="body-text-l">read the text on the following page <strong>using your screen reader</strong></li>
+                <li class="body-text-l"><strong>Fill in the form</strong> on the page
+                <li class="body-text-l">submit your answers</li>
+            </ol>
+
+    </section>
+
+    <a href="task-1.html" class="btn" role="button">Start task</a>
+</main>
+
+{% endblock %}
